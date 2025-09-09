@@ -1,6 +1,6 @@
 # IBM Project on Stock market tips for beginner
 
-We made this project under the guidance of IBM Faculty named as prof. Parwinder sir.
+M,ade this project under the guidance of IBM Faculty named as prof. Parwinder sir.
 
 You can experience the website from this url. (http://34.201.103.7/)
 
